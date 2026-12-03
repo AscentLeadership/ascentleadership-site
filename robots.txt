@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /talk/
+Sitemap: https://ascentleadership.co/sitemap.xml
