@@ -36,7 +36,7 @@
       var name = (form.querySelector('[name=name]') || {}).value || '';
       var email = (form.querySelector('[name=email]') || {}).value || '';
       var body = 'Please add me to Field Notes.%0D%0AName: ' + encodeURIComponent(name) + '%0D%0AEmail: ' + encodeURIComponent(email);
-      window.location.href = 'mailto:keith@ascentleadership.co?subject=' + encodeURIComponent('Subscribe me to Field Notes') + '&body=' + body;
+      window.location.href = 'mailto:info@ascentleadership.co?subject=' + encodeURIComponent('Subscribe me to Field Notes') + '&body=' + body;
       var msg = form.parentNode.querySelector('.signup-msg');
       if (msg) { msg.textContent = 'Your email app should open with a ready-to-send request. Thank you.'; }
     });
